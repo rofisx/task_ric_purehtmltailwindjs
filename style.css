@@ -1,0 +1,28 @@
+/* Mobile-first tweak requested: explicit 300px breakpoint example */
+@media (min-width: 300px) {
+    .min300\:text-base {
+        font-size: 1rem;
+    }
+
+    .min300\:px-6 {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+/* smooth fade-in */
+.fade-in {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Modal lock */
+.lock {
+    overflow: hidden;
+}

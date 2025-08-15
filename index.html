@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Refined Island Creations</title>
+
+    <!-- Tailwind (CDN for quick preview). In production, compile with a config file. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind config (optional) to tighten the type scale for this page) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica", "Arial"],
+                        body: ["Inter", "ui-sans-serif", "system-ui"],
+                    },
+                    colors: {
+                        ink: {
+                            50: "#f7f7f7",
+                            100: "#efefef",
+                            200: "#e5e5e5",
+                            700: "#2c2c2c",
+                            900: "#0a0a0a",
+                        },
+                    },
+                    boxShadow: {
+                        soft: "0 6px 30px rgba(0,0,0,.15)",
+                    },
+                },
+            },
+        };
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-ink-900 font-body antialiased">
+    <!-- Sticky top bar -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-ink-100">
+        <div class="max-w-6xl mx-auto px-4 py-8 min300:px-6 flex items-center justify-between h-12">
+            <div class="tracking-tight text-xl font-bold">AN INVITATION <br /> TO THE HIDDEN</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="w-full">
+            <div class="w-full">
+                <img src="assets/hero.jpg" loading="lazy" decoding="async" width="1920" height="1080"
+                    class="w-full h-[60vh] object-cover object-center" alt="Hero" />
+            </div>
+            <!-- Stats and Intro in one row below image -->
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-6 gap-6 mt-6 px-4 items-start">
+                <!-- Stat 1 -->
+                <div class="uppercase col-span-1">
+                    <p class="text-xs tracking-widest">Curated Selection Of</p>
+                    <p class="font-bold">Fine Spirits</p>
+                </div>
+                <!-- Stat 2 -->
+                <div class="uppercase col-span-1">
+                    <p class="text-xs tracking-widest">A Hidden Gem</p>
+                    <p class="font-bold">7 Nights / Week</p>
+                </div>
+                <!-- Intro Text -->
+                <div class="col-span-4">
+                    <p class="text-sm sm:text-base leading-relaxed">
+                        Step into a place where time slows down and the night feels endless. Our speakeasy offers a
+                        unique,
+                        intimate atmosphere, perfect for those seeking something more than the usual. Come for the
+                        experience,
+                        stay for the vibe.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Center Title Block -->
+        <section class="max-w-4xl mx-auto text-center px-4 min300:px-6 mt-12 md:mt-16 fade-in">
+            <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">BEHIND</h2>
+            <p class="mt-2 text-[12px] md:text-sm uppercase tracking-wide text-ink-700">Closed Doors</p>
+            <p class="mt-4 text-sm md:text-base text-ink-700">Our speakeasy offers an atmosphere that's both sleek and
+                relaxed, perfect for those who appreciate the finer things in life. Whether you're here for a quiet
+                drink or to linger into the night, every moment feels exclusive.</p>
+        </section>
+
+        <!-- Gallery -->
+        <section class="max-w-6xl mx-auto px-4 min300:px-6 mt-10 md:mt-14">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+                <!-- 6 gallery items -->
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/grapes.jpg">
+                    <img class="w-full aspect-square object-cover grayscale group-hover:grayscale-0 transition duration-500"
+                        src="assets/grapes.jpg" alt="Marbles" />
+                </button>
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/bottle_whine.jpeg">
+                    <img class="w-full aspect-square object-cover" src="assets/bottle_whine.jpeg" alt="Bottles" />
+                </button>
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/glass_whine.jpeg">
+                    <img class="w-full aspect-square object-cover" src="assets/glass_whine.jpeg" alt="Bar Tools" />
+                </button>
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/water.jpeg">
+                    <img class="w-full aspect-square object-cover" src="assets/water.jpeg" alt="Sea Foam" />
+                </button>
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/neon_cocktails.jpg">
+                    <img class="w-full aspect-square object-cover" src="assets/neon_cocktails.jpg" alt="Cocktails" />
+                </button>
+                <button class="group relative overflow-hidden rounded focus:outline-none"
+                    data-modal-src="assets/black_rock.jpeg">
+                    <img class="w-full aspect-square object-cover" src="assets/black_rock.jpeg" alt="Ink Splash" />
+                </button>
+            </div>
+
+            <div class="text-center mt-8 md:mt-10">
+                <a href="#"
+                    class="inline-block border border-ink-900 px-6 py-2 rounded tracking-wide text-xs font-medium hover:bg-ink-900 hover:text-white transition">GUEST
+                    LIST</a>
+            </div>
+        </section>
+
+        <!-- Footer / contact -->
+        <footer id="contact" class="mt-16 md:mt-20 border-t border-ink-100">
+            <div class="max-w-6xl mx-auto px-4 min300:px-6 py-8 text-sm text-ink-700">
+                <p>© 2025 To The Hidden. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Image Modal -->
+    <div id="imgModal" class="fixed inset-0 z-50 hidden place-items-center bg-black/70 p-4">
+        <button id="modalClose" class="absolute top-3 right-3 text-white text-2xl leading-none"
+            aria-label="Close">×</button>
+        <img id="modalImg" src="" alt="Preview" class="max-h-[85vh] w-auto rounded shadow-soft" />
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
